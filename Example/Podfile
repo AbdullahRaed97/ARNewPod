@@ -1,0 +1,13 @@
+use_frameworks!
+
+platform :ios, '10.0'
+
+target 'ARNewPod_Example' do
+  pod 'ARNewPod', :path => '../'
+
+  target 'ARNewPod_Tests' do
+    inherit! :search_paths
+
+    
+  end
+end
